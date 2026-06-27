@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A2810"/>
+      <stop offset="50%" stop-color="#52391A"/>
+      <stop offset="100%" stop-color="#2A1C08"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect x="50" y="50" width="800" height="1100" fill="none" stroke="#C9A55A" stroke-opacity="0.2" stroke-width="1"/>
+  <rect x="80" y="80" width="740" height="1040" fill="none" stroke="#C9A55A" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="50" y1="560" x2="850" y2="560" stroke="#C9A55A" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="450" y="575" text-anchor="middle" fill="#C9A55A" font-family="Georgia, serif" font-size="18" letter-spacing="6" opacity="0.8">SALÓN TENTACION</text>
+  <text x="450" y="608" text-anchor="middle" fill="#C9A55A" font-family="Georgia, serif" font-size="12" letter-spacing="4" opacity="0.4">INTERIOR · LA JONQUERA, GIRONA</text>
+</svg>

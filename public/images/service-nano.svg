@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#42301A"/>
+      <stop offset="55%" stop-color="#5A4024"/>
+      <stop offset="100%" stop-color="#2E200E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="40" y="40" width="720" height="520" fill="none" stroke="#C9A55A" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="400" y="290" text-anchor="middle" fill="#C9A55A" font-family="Georgia, serif" font-size="20" letter-spacing="6" opacity="0.85">NANO RINGS</text>
+  <text x="400" y="320" text-anchor="middle" fill="#C9A55A" font-family="Georgia, serif" font-size="12" letter-spacing="3" opacity="0.45">MICRO-ANILLOS SIN CALOR</text>
+</svg>
